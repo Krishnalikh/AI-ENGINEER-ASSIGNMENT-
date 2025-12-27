@@ -1,0 +1,110 @@
+{
+  "form_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "status": "success",
+  "form_type": "application",
+  "extracted_fields": {
+    "name": {
+      "value": "John Michael Smith",
+      "confidence": "high",
+      "matched_pattern": "name"
+    },
+    "email": {
+      "value": "john.smith@example.com",
+      "confidence": "high",
+      "matched_pattern": "email"
+    },
+    "phone": {
+      "value": "+1-555-123-4567",
+      "confidence": "high",
+      "matched_pattern": "phone"
+    },
+    "date": {
+      "value": "01/15/1990",
+      "confidence": "high",
+      "matched_pattern": "date"
+    },
+    "address": {
+      "value": "123 Main Street, New York, NY 10001",
+      "confidence": "high",
+      "matched_pattern": "address"
+    },
+    "id_number": {
+      "value": "123456789",
+      "confidence": "high",
+      "matched_pattern": "id_number"
+    },
+    "gender": {
+      "value": "Male",
+      "confidence": "high",
+      "matched_pattern": "gender"
+    },
+    "nationality": {
+      "value": "American",
+      "confidence": "high",
+      "matched_pattern": "nationality"
+    },
+    "occupation": {
+      "value": "Software Engineer",
+      "confidence": "high",
+      "matched_pattern": "occupation"
+    }
+  },
+  "raw_text": "APPLICATION FORM\n\nName: John Michael Smith\nEmail: john.smith@example.com\nPhone: +1-555-123-4567\nDate of Birth: 01/15/1990\nAddress: 123 Main Street, New York, NY 10001\nID Number: 123456789\nGender: Male\nNationality: American\nOccupation: Software Engineer",
+  "detected_boxes": 45,
+  "table_data": [
+    ["Field", "Value"],
+    ["Name", "John Michael Smith"],
+    ["Email", "john.smith@example.com"],
+    ["Phone", "+1-555-123-4567"]
+  ],
+  "validation_results": {
+    "name": {
+      "value": "John Michael Smith",
+      "is_valid": true,
+      "validation_message": "Valid full name",
+      "confidence": 0.95,
+      "original_confidence": "high"
+    },
+    "email": {
+      "value": "john.smith@example.com",
+      "is_valid": true,
+      "validation_message": "Valid format",
+      "confidence": 0.95,
+      "original_confidence": "high"
+    },
+    "phone": {
+      "value": "+1-555-123-4567",
+      "is_valid": true,
+      "validation_message": "Valid format",
+      "confidence": 0.9,
+      "original_confidence": "high"
+    },
+    "date": {
+      "value": "01/15/1990",
+      "is_valid": true,
+      "validation_message": "Valid date",
+      "confidence": 0.9,
+      "original_confidence": "high"
+    },
+    "gender": {
+      "value": "Male",
+      "is_valid": true,
+      "validation_message": "Valid gender",
+      "confidence": 0.95,
+      "original_confidence": "high"
+    }
+  },
+  "validation_summary": {
+    "total_fields": 9,
+    "valid_fields": 9,
+    "invalid_fields": 0,
+    "validation_rate": 1.0,
+    "average_confidence": 0.93,
+    "status": "passed"
+  },
+  "metadata": {
+    "processor": "Tesseract OCR",
+    "preprocessing": "Applied"
+  },
+  "created_at": "2024-01-15T10:30:45.123456"
+}

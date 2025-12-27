@@ -1,0 +1,16 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pytesseract==0.3.10
+opencv-python-headless==4.9.0.80
+pillow==10.2.0
+numpy==1.26.3
+pandas==2.2.0
+scikit-learn==1.4.0
+pydantic==2.5.3
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+aiofiles==23.2.1
+supabase==2.3.4
+regex==2023.12.25
